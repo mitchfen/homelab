@@ -8,7 +8,7 @@ variable "namespace" {
 variable "kube_prometheus_stack_chart_version" {
   description = "Pinned kube-prometheus-stack Helm chart version."
   type        = string
-  default     = "93.9.0"
+  default     = "94.4.2"
   nullable    = false
 }
 
